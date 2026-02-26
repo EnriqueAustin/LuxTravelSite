@@ -1,0 +1,57 @@
+import { Tier } from '@/types';
+
+export const tiers: Tier[] = [
+    {
+        id: 'silver',
+        name: 'Silver',
+        tagline: 'Your gateway to elevated travel',
+        priceLabel: 'From €5,000 / year',
+        perks: [
+            'Priority booking on all destinations',
+            'Dedicated travel advisor',
+            'Airport lounge access worldwide',
+            'Complimentary travel insurance',
+            '10% savings on experiences',
+            'Quarterly destination preview',
+        ],
+        featured: false,
+        gradient: 'from-gray-400 to-gray-300',
+    },
+    {
+        id: 'black',
+        name: 'Black',
+        tagline: 'For the discerning globetrotter',
+        priceLabel: 'From €15,000 / year',
+        perks: [
+            'Everything in Silver',
+            '24/7 private concierge line',
+            'Complimentary suite upgrades',
+            'Private airport transfers',
+            'Exclusive member events',
+            'Michelin dining reservations',
+            '20% savings on experiences',
+            'Annual luxury gift',
+        ],
+        featured: false,
+        gradient: 'from-gray-800 to-gray-600',
+    },
+    {
+        id: 'obsidian',
+        name: 'Obsidian',
+        tagline: 'The pinnacle of bespoke luxury',
+        priceLabel: 'By invitation only',
+        perks: [
+            'Everything in Black',
+            'Bespoke itinerary design',
+            'Private jet booking service',
+            'Yacht charter concierge',
+            'Priority Michelin reservations',
+            'Personal shopper & stylist',
+            'Unlimited guest passes',
+            'Annual retreat invitation',
+            'Lifetime membership guarantee',
+        ],
+        featured: true,
+        gradient: 'from-cyan-500 via-purple-500 to-fuchsia-500',
+    },
+];
